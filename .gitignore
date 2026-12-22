@@ -1,0 +1,14 @@
+.data/
+.demo-pids/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+dist/
+build/
+.ruff_cache/
+.mypy_cache/
+*.sqlite3
